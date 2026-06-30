@@ -1,0 +1,39 @@
+<!-- فقط بخش‌های تغییر کرده/اضافه شده رو ببین -->
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<style>
+/* 💓 قلب */
+.heart{
+  position:absolute;
+  color:#ff4d6d;
+  font-size:18px;
+  animation:floatUp 2s linear forwards;
+}
+@keyframes floatUp{
+  from{transform:translateY(0);opacity:1;}
+  to{transform:translateY(-200px);opacity:0;}
+}
+</style>
+
+<!-- ⏰ مرحله 4 اصلاح شد (پرچم اضافه شد) -->
+<div class="option" onclick="select(this,'time','20 DE / 21:30 IR')">
+🇩🇪 20:00 / 🇮🇷 21:30
+</div>
+<div class="option" onclick="select(this,'time','21 DE / 22:30 IR')">
+🇩🇪 21:00 / 🇮🇷 22:30
+</div>
+<div class="option" onclick="select(this,'time','22 DE / 23:30 IR')">
+🇩🇪 22:00 / 🇮🇷 23:30
+</div>
+
+<!-- ✨ مرحله جدید (step4.5 → step5) -->
+<div class="container hidden" id="step4_5">
+<h2>موزیک حال و هوا؟ 🎵</h2>
+<div class="option" onclick="select(this,'musicMood','آروم')">آروم 🎧</div>
+<div class="option" onclick="select(this,'musicMood','عاشقانه')">عاشقانه 💕</div>
+<div class="option" onclick="select(this,'musicMood','هیجانی')">هیجانی 🔥</div>
+<br>
+<button onclick="back(4)">⬅️</button>
+<button class="yes" onclick="next(5)">ادامه</button>
+</div>
